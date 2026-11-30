@@ -11,6 +11,7 @@ export const metadata = {
   title: "Markdown Editor",
   description: "A modern markdown editor with AI enhancement",
   author: "Sivaprakash Senthilnathan",
+  other: { "argus-site-verification": "3uV9XmAgkDjmR63sMzcjNIQ7yztMUyjjHGCx1tDr" },
 }
 
 export default function RootLayout({
